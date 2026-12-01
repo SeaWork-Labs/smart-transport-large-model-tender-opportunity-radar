@@ -1,0 +1,19 @@
+display_name: "智慧交通大模型招投标商机雷达"
+display_name_en: "Smart Transport Large Model Tender Opportunity Radar"
+short_description: "发现交通大模型与智能交通模型平台招投标线索，核验模型口径与场景清单"
+description: "查询各级交通运输主管部门、公路与道路运输管理机构、高速公路与轨道运营单位、公安交管、民航与港航单位及国有企业采购交通大模型、交通行业模型与智慧交通大模型应用平台的招标、中标及采购意向公告，覆盖交通行业语料与知识库建设、模型训练与微调、模型服务与推理部署、智能体与场景应用开发、交通事件识别与态势研判、信号优化与拥堵治理、出行服务与交通智能问答、执法与养护辅助、应急处置、数据智能分析与报告生成、系统集成与接口对接、模型测评与运营、运维与升级；模型能力范围、语料来源、场景清单、指标口径、部署形态、算力环境、建设周期与验收标准以公告及采购文件原文为准，不预设配置。默认全国近30个自然日第1页，分析默认近6个月有限样本。区分平台建设与模型开发、场景运营与数据服务、运维与升级三类；通用大模型应用开发平台、AI训练推理与算力平台、人工智能私有化平台、通用RAG知识库、视觉识别算法授权、交通工程与设施采购、执法信息系统运维、车道收费软件、交通仿真与规划模型不自动纳入。不评价模型能力与厂商排名，不索取车牌轨迹与监控影像。"
+default_prompt: "使用 $smart-transport-large-model-tender-opportunity-radar 查找交通大模型与智慧交通大模型平台招投标商机，并依据公告核验模型能力范围、语料来源、场景清单、指标口径、部署形态、算力环境、建设周期及验收标准。"
+examples_zh:
+  - "查全国近30天交通大模型采购公告，先看第1页。"
+  - "核验这份招标是否明确写出模型能力范围、语料来源、场景清单、指标口径、部署形态、算力环境、建设周期及验收标准。"
+  - "分析近6个月交通大模型招投标公告的地区分布，区分平台建设与模型开发、场景运营与数据服务、运维与升级，说明样本范围与限制。"
+examples_en:
+  - "Find transport large model procurement notices nationwide from the last 30 days and show the first page."
+  - "Verify whether this tender states model scope, corpus sources, scenario lists, metrics, deployment, compute environment, timelines and acceptance criteria."
+  - "Analyze the regional distribution of transport large model tenders over the last six months, separating platform build and model development, scenario operations and data services, and maintenance, and state the sample limits."
+interface:
+  display_name: "智慧交通大模型招投标商机雷达"
+  short_description: "发现交通大模型与智能交通模型平台招投标线索，核验模型口径与场景清单"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $smart-transport-large-model-tender-opportunity-radar 查找并核验交通大模型招投标商机。"
